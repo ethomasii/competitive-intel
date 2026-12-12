@@ -2,7 +2,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Competitive Intelligence Brief: Orchestration Competitors (as of 2026-12-11)</title>
+<title>Dagster Competitive Intelligence Brief: Orchestration Rivals</title>
 <script>try{var s=localStorage.getItem("dashboard-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 <style>
 :root{--accent:#7c5cff;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
@@ -58,18 +58,18 @@ footer .hist a{margin-right:10px}
 
 <div class="wrap">
 <header>
-  <div><h1>Competitive Intelligence Brief: Orchestration Competitors (as of 2026-12-11)</h1><div class="sub">Prefect, Airflow/Astronomer, Kestra, Flyte/Union.ai - refreshed every morning</div></div>
-  <div class="stamp"><span class="dot"></span>Updated Dec 11, 2026 7:03 AM PST<button class="theme-btn" type="button" id="theme-btn" aria-label="Switch light or dark mode">&#9680; Theme</button></div>
+  <div><h1>Dagster Competitive Intelligence Brief: Orchestration Rivals</h1><div class="sub">Prefect, Airflow/Astronomer, Kestra, Flyte/Union.ai - refreshed every morning</div></div>
+  <div class="stamp"><span class="dot"></span>Updated Dec 12, 2026 7:03 AM PST<button class="theme-btn" type="button" id="theme-btn" aria-label="Switch light or dark mode">&#9680; Theme</button></div>
 </header>
-<div class="summary">Reference date is 2026-12-11 (newest fetch). Prefect, Kestra and Flyte/Union each have dated items in the last ~48 hours or a recent-looking packaging signal. Airflow/Astronomer has nothing dated in the window. Several GitHub releases show no date on the page, so they are flagged as undated and not confirmed as new.</div>
+<div class="summary">Window: roughly Dec 10-12, 2026 (newest fetch Dec 12, 2026 15:01 UTC). Dated activity is limited to Prefect releases and one Flyte/Union.ai blog post. The Prefect site&#x27;s Dagster branding (undated) and Union&#x27;s usage-based pricing page are worth watching. Airflow and Kestra show nothing verifiably new in the window.</div>
 <div class="kpis">
-  <div class="kpi"><div class="l">Competitors with new activity</div><div class="v">3 of 4</div></div>
+  <div class="kpi"><div class="l">Competitors with dated news in window</div><div class="v">2 of 4</div><div class="d tone-neutral">Prefect, Flyte/Union.ai</div></div>
 
-  <div class="kpi"><div class="l">RESPOND</div><div class="v">0</div></div>
+  <div class="kpi"><div class="l">RESPOND ratings</div><div class="v">0</div></div>
 
-  <div class="kpi"><div class="l">WATCH</div><div class="v">3</div></div>
+  <div class="kpi"><div class="l">WATCH ratings</div><div class="v">2</div><div class="d tone-warning">Prefect, Flyte/Union.ai</div></div>
 
-  <div class="kpi"><div class="l">IGNORE</div><div class="v">1</div></div>
+  <div class="kpi"><div class="l">IGNORE ratings</div><div class="v">2</div><div class="d tone-neutral">Airflow/Astronomer, Kestra</div></div>
 </div>
 <div class="grid">
 
@@ -78,7 +78,7 @@ footer .hist a{margin-right:10px}
       <div><h2>Prefect</h2></div>
       <span class="badge tone-warning">WATCH</span>
     </div>
-    <div class="take">Two releases (3.9.7 on Dec 10, undated 3.9.8) and a Dec 9 roadmap recap, plus the Prefect site now presenting Dagster in its product nav; worth verifying that last point before deciding on a response.</div>
+    <div class="take">Prefect shipped routine point releases (3.9.7, 3.9.8, 3.9.9.dev1) with nothing competitive, but its blog nav (undated) lists Dagster as a product alongside Prefect and FastMCP, which should be verified.</div>
     <div class="card-body"><div class="card-main">
     
     
@@ -86,21 +86,21 @@ footer .hist a{margin-right:10px}
     
     <div class="sec"><h3>New features</h3>
       
-      <ul><li>3.9.7 (Dec 10): JSON values decoded in `prefect deploy --job-variable`, Docket Redis URL masked (SecretStr; use --show-secrets), opt-in Rich tracebacks, collapsible tracebacks in ui-v2 run logs, ID-cursor pagination for flows and deployments, flow run creation made idempotent across client retries, redeploy no longer unpauses a paused deployment.</li><li>3.9.8 &#x27;Just JSON&#x27; (undated, after Dec 10): orjson removed from prefect and prefect-client; breaking-ish upgrade note (use the json serializer backend, add orjson explicitly if imported, prefect[redis] needs prefect-redis&gt;=0.5.0).</li><li>Dec 9 roadmap recap blog: admin dashboards, flow archival, skills over MCP in FastMCP Gateway as upcoming or in-progress items.</li></ul>
+      <ul><li>3.9.8 (Dec 10): `orjson` removed from `prefect` and `prefect-client`; new writes use the standard `json` serializer, existing hook-free `orjson` results stay readable</li><li>3.9.7 (Dec 10): `prefect deploy --job-variable` now parses JSON values; deployments and flows can be listed without deep offsets; Docket Redis URL is masked in settings output; opt-in Rich tracebacks; flow run creation made idempotent across client retries; redeploying no longer unpauses a paused deployment</li><li>3.9.9.dev1 nightly (Dec 12): Dask task runner gains cancellation support; `return_state` on `Task.submit` deprecated; ECS worker and Kubernetes worker fixes; dependency and CI housekeeping</li><li>Mostly maintenance and hardening, with no major new orchestration capability</li></ul>
     </div>
     
     <div class="sec"><h3>Pricing</h3>
-      <p>Pricing page lists Hobby (free), Starter ($100/mo), Team ($100/user/mo) and Enterprise (custom), with seat/workspace-based, non-usage pricing. Nothing on the page is marked new, so no pricing change can be confirmed.</p>
+      <p>The pricing page shows Hobby (free, 2 users, 5 deployments), Starter ($100/mo), Team ($100/user/mo, 4-8 users) and custom Enterprise, with a pointer to FastMCP Gateway pricing. Nothing on the page marks a recent change, so no pricing movement is confirmed.</p>
       
     </div>
     
     <div class="sec"><h3>Positioning</h3>
-      <p>Prefect&#x27;s pricing page links &#x27;FastMCP Gateway, our managed MCP platform&#x27;. The blog continues the MCP/agent theme (MCP Events Dec 7, MCP auth Dec 2, ThruWire acquisition Nov 30). Separately, the Prefect site nav shows a &#x27;Dagster&#x27; product group (data orchestration, catalog, quality, ETL/ELT) linking to dagster.io, docs.dagster.io and our Slack/GitHub, and the Oct 22 sponsorship post names Dagster among the libraries behind its products. The rows do not say when this appeared or what it means.</p>
+      <p>Blog posts dated Dec 9 and earlier (Q4 roadmap recap, MCP and FastMCP content, ThruWire acquisition on Nov 30) are outside the 48-hour window. The blog page&#x27;s product navigation lists Dagster (data orchestration, data catalog, data quality, ETL/ELT) with Dagster docs, Slack and GitHub links next to Prefect and FastMCP, and an Oct 22 post refers to libraries behind &#x27;Prefect, Dagster, and FastMCP&#x27;. The page is undated and the relationship is not explained in the supplied rows, so treat it as unverified.</p>
       
     </div>
     
     <div class="sec"><h3>Should we respond?</h3>
-      <p>WATCH. The release and roadmap items are routine. The Dagster presence in Prefect&#x27;s nav is the one item that could need action: verify within a day what it is (partnership, listing or something else) and whether it is new, then escalate to RESPOND if it affects how we are presented.</p>
+      <p>WATCH. No response is needed to the releases. Verify the Dagster branding on prefect.io (what it is and when it appeared) and check with marketing and legal whether anything needs correcting or clarifying.</p>
       
     </div>
     
@@ -113,29 +113,29 @@ footer .hist a{margin-right:10px}
       <div><h2>Apache Airflow / Astronomer</h2></div>
       <span class="badge tone-neutral">IGNORE</span>
     </div>
-    <div class="take">Nothing dated within the last 48 hours; the latest dated posts are Astronomer&#x27;s Dec 7 blog and the Airflow 3.4.0 launch posts from early November.</div>
+    <div class="take">Nothing verifiably new in the last 48 hours: the newest dated items are the Astronomer blog from Dec 7 and the Airflow 3.4.0 blog from Nov 6.</div>
     <div class="card-body"><div class="card-main">
     
     
     </div><div class="card-side">
     
     <div class="sec"><h3>New features</h3>
-      <p>No dated release or blog item in the window. Airflow 3.4.0 (Task Loops, non-Python Dag importers, psycopg3 default) is marked Latest but its blog posts are dated Nov 6 (Apache) and Nov 9 (Astronomer). Airflow TypeScript, Java and Go SDK 1.0.0 releases are listed above 3.4.0 with no date, so they cannot be confirmed as new. Astronomer blog newest item is Dec 7 (&#x27;The plumbing is the point&#x27;), about 4 days old.</p>
+      <p>No dated release or blog post falls in the window. The GitHub releases page lists Go, Java and TypeScript SDK 1.0.0 (stable) above Airflow 3.4.0 (Task Loops, a Dag Importer for non-Python Dags, psycopg3 as the default Postgres driver) and 3.3.2, but shows no dates for them. Their timing is unconfirmed, and the 3.4.0 blog post is dated Nov 6.</p>
       
     </div>
     
     <div class="sec"><h3>Pricing</h3>
-      <p>Astro pricing page shows usage-based pricing (Developer from $0.35/hr, Team from $0.42/hr, Business, Enterprise, Enterprise Business Critical, Astro Private Cloud; Otto intelligence fee from $1.25/M tokens). Nothing reads as a recent change.</p>
+      <p>The Astro pricing page shows usage-based pricing: Developer from $0.35/hr deployments, Team from $0.42/hr, plus Business, Enterprise, Enterprise Business Critical and Astro Private Cloud. Dedicated clusters start at $2.40/hr, workers at $0.13/hr, and Otto has an intelligence fee from $1.25/M tokens. Nothing on the page is flagged as a recent change.</p>
       
     </div>
     
     <div class="sec"><h3>Positioning</h3>
-      <p>Astronomer continues agentic orchestration messaging (Otto, &#x27;plumbing is the point&#x27; Dec 7). No new shift visible in the window.</p>
+      <p>The Dec 7 Astronomer post &#x27;The plumbing is the point&#x27; frames agentic orchestration for enterprise intelligence. It is about 5 days old, so outside the window. Astronomer also promotes Otto, its data engineering agent, and AI orchestration content.</p>
       
     </div>
     
     <div class="sec"><h3>Should we respond?</h3>
-      <p>IGNORE. No confirmed new item. Re-check the undated Java/Go/TypeScript SDK 1.0.0 releases next cycle in case dates surface.</p>
+      <p>IGNORE for this cycle. If cheap to do, confirm the release dates of the Airflow Go, Java and TypeScript SDK 1.0.0 releases, since multi-language Dag authoring is a notable direction.</p>
       
     </div>
     
@@ -146,31 +146,31 @@ footer .hist a{margin-right:10px}
   <section class="card">
     <div class="card-h">
       <div><h2>Kestra</h2></div>
-      <span class="badge tone-warning">WATCH</span>
+      <span class="badge tone-neutral">IGNORE</span>
     </div>
-    <div class="take">A Dec 9 post on a governed MCP tool catalog for agents and a fresh, undated v2.0.15 patch continue Kestra&#x27;s agent-governance push, which follows the Dec 1 2.1 launch.</div>
+    <div class="take">No dated Kestra release or post falls in the last 48 hours, and the pricing page shows no identifiable recent change.</div>
     <div class="card-body"><div class="card-main">
     
     
     </div><div class="card-side">
     
     <div class="sec"><h3>New features</h3>
+      <p>The GitHub releases page lists v2.0.15 and v2.1.0 at the top, but the rows carry no dates, so they cannot be placed in the window. The v2.1.0 notes cover AI Copilot and platform MCP server tools, approvals, assets, and dashboards. The Kestra 2.1 launch post is dated Dec 1, and the latest blog post is dated Dec 9, both outside the window.</p>
       
-      <ul><li>v2.0.15 (undated, newest on the releases page): parallel plugin install, plugins can handle OpenTelemetry traces, default Gemini model updated, fixes across dashboards, flows, KV store, scheduler, secrets and workers.</li><li>v2.1.0 is the &#x27;Latest&#x27; tag, with a launch blog dated Dec 1 (outside the window): platform MCP server tools, multi-provider AI Copilot, assets lineage, approvals, Loop improvements.</li><li>Dec 9 blog: governed tool catalog, from OpenAPI spec to approved MCP tool.</li></ul>
     </div>
     
     <div class="sec"><h3>Pricing</h3>
-      <p>Pricing page shows Kestra Core (open source), Kestra Cloud (usage-based, &#x27;Request access&#x27;) and Kestra Enterprise (instance-based). The &#x27;Workers on your own infrastructure&#x27; row for Cloud reads &#x27;Coming soon&#x27;. No dated pricing change is visible.</p>
+      <p>The page shows three editions: Core (open source, Apache 2.0), Cloud (usage-based, &#x27;Request access&#x27;, with workers on your own infrastructure marked &#x27;Coming soon&#x27;) and Enterprise (instance-based). Nothing marks a recent change.</p>
       
     </div>
     
     <div class="sec"><h3>Positioning</h3>
-      <p>Messaging centres on agent governance and MCP: governed tool catalogs, MCP server with approvals, Cases and Assets for infrastructure incidents (Dec 6). Prior posts position Kestra 2.0 as an Airflow and Dagster alternative.</p>
+      <p>The Dec 9 post on a governed MCP tool catalog for AI agents continues the agent-governance theme. It falls just outside the window.</p>
       
     </div>
     
     <div class="sec"><h3>Should we respond?</h3>
-      <p>WATCH. Governed-agent and MCP positioning overlaps with where we may compete, but nothing in the window is a direct competitive threat. Track whether Cloud workers on customer infrastructure ships.</p>
+      <p>IGNORE. Keep an eye on Kestra Cloud availability and its governance and AI-agent story.</p>
       
     </div>
     
@@ -183,7 +183,7 @@ footer .hist a{margin-right:10px}
       <div><h2>Flyte / Union.ai</h2></div>
       <span class="badge tone-warning">WATCH</span>
     </div>
-    <div class="take">The Union pricing page reads as a recent packaging shift (published usage rate card, $950 Team minimum, &#x27;New&#x27; cost insights, early-access On-Demand Compute), but no page marks it as a dated change.</div>
+    <div class="take">Union.ai&#x27;s pricing page publishes a transparent usage-based model (per action, vCPU, memory and GPU class, first $950 free) with On-Demand Compute, Sandboxes and Cost insights flagged, and the Dec 10 RL post continues its durable-AI-runtime positioning.</div>
     <div class="card-body"><div class="card-main">
     
     
@@ -191,39 +191,39 @@ footer .hist a{margin-right:10px}
     
     <div class="sec"><h3>New features</h3>
       
-      <ul><li>Flyte v2.0.59 (undated, latest): system retry policy per task, resource failures classified as user failures, task-level cache_max_age honored, queued-task timeouts enforced, storage and registry credential APIs, Helm charts published to GHCR.</li><li>Dec 10 blog: LoRA screening for RL ablations (84 GRPO runs).</li><li>Dec 8 blog (borderline, ~3 days): Union On-Demand Compute in early access, run on Union-operated GPUs and CPUs, billed per minute via the union-ondemand queue.</li></ul>
+      <ul><li>Dec 10 blog: a screening study of 84 GRPO runs on Qwen3-4B and 8B (LoRA vs full weight), part of a series on RL training on a durable AI runtime</li><li>Flyte GitHub v2.0.59 sits at the top of the releases page with no date. It contains backend fixes and features such as Loki log fallback, per-project-domain namespaces, and Helm charts published to GHCR</li><li>The pricing page lists Union On-Demand Compute and Union Sandboxes as early access, and &#x27;Cost insights&#x27; with a New tag; none of these is dated</li></ul>
     </div>
     
     <div class="sec"><h3>Pricing</h3>
-      <p>Pricing page shows Team at a $950/mo minimum credited to usage (first month waived, no card at signup) and custom Enterprise on an annual commit. It publishes four usage meters: actions ($0.0030 falling to $0.0003), vCPU-hour, GB-hour and GPU-hour by three GPU classes. Union-managed clusters cost $500 per cluster per month, capped at $2,500. The comparison table tags &#x27;Cost insights&#x27; as New and lists On-Demand Compute and Sandboxes as early access. Dates are not shown, so this is a judgment that it reads as recent packaging, not a confirmed change.</p>
+      <p>The page shows Team ($950/mo minimum, credited back to usage, waived in the first month) and Enterprise (annual commit, fully credited). Four published ladders apply: actions ($0.0030 falling to $0.0003 per action at 10M+), vCPU, memory, and GPU by three classes (Class 1 from $0.068/hr, Class 2 from $0.24/hr, Class 3 from $0.89/hr). Union-managed clusters cost $500 each per month, capped at $2,500. The page also lays out a Flyte (open source) to Team to Enterprise graduation path. The page itself is undated, so whether this is a recent change is not confirmed; the Dec 8 On-Demand Compute and Dec 1 Union-Managed self-serve posts suggest recent packaging activity.</p>
       
     </div>
     
     <div class="sec"><h3>Positioning</h3>
-      <p>Union frames itself as a &#x27;durable AI runtime for training, serving, and agents&#x27; and positions Team as the on-ramp from open-source Flyte. Recent posts: self-serve Union-Managed (Dec 1), Slurm connector (Dec 2), Volumes (Nov 24), gang scheduling with Kueue (Nov 18), plus a Mercor RL recipe series.</p>
+      <p>Positioned as a &#x27;durable AI runtime for training, serving and agents&#x27;. Blog themes include agent harness versioning, RL recipes, Slurm connector, Volumes, and gang scheduling with Kueue. The Dec 10 RL post is within the window; the Dec 8 On-Demand Compute and Dec 4 harness posts are just outside.</p>
       
     </div>
     
     <div class="sec"><h3>Should we respond?</h3>
-      <p>WATCH. Fully published usage pricing and a low-friction Team tier could pressure AI/ML-heavy evaluations. Compare our packaging for GPU-heavy workloads and monitor On-Demand Compute leaving early access.</p>
+      <p>WATCH. No immediate response, but benchmark Union&#x27;s published action-plus-compute ladders and GPU-class pricing against our own packaging, and track how its AI/agent and RL narrative overlaps our positioning.</p>
       
     </div>
     
-    <div class="sec src"><h3>Sources</h3><a href="https://github.com/flyteorg/flyte/releases" target="_blank" rel="noopener">Releases · flyteorg/flyte</a><a href="https://www.union.ai/blog" target="_blank" rel="noopener">The Union.ai Blog</a><a href="https://www.union.ai/pricing" target="_blank" rel="noopener">Union.ai Pricing</a></div>
+    <div class="sec src"><h3>Sources</h3><a href="https://github.com/flyteorg/flyte/releases" target="_blank" rel="noopener">Releases · flyteorg/flyte</a><a href="https://www.union.ai/blog" target="_blank" rel="noopener">The Union.ai Blog</a><a href="https://www.union.ai/pricing" target="_blank" rel="noopener">Simple Pricing for Complex AI Systems | Union.ai</a></div>
     </div></div>
   </section>
 
 </div>
 
 <section class="page-sec"><h2>What&#39;s new</h2>
-  <ul><li>Prefect - 2026-12-10 - Prefect 3.9.7 released (stable): JSON parsing for `prefect deploy --job-variable`, Docket Redis URL masked as a SecretStr, opt-in Rich tracebacks, collapsible tracebacks in ui-v2 run logs, a long list of bug fixes (deployment pause/redeploy behaviour, idempotent flow run creation)</li><li>Prefect - undated (listed above 3.9.7, so after Dec 10) - Prefect 3.9.8 &#x27;Just JSON&#x27;: removes orjson from prefect and prefect-client; use the standard json serializer backend for new writes; prefect[redis] now requires prefect-redis&gt;=0.5.0</li><li>Prefect - 2026-12-09 - Blog: &#x27;Prefect Q4 roadmap recap: admin dashboards, skills over MCP and what comes next&#x27; (admin dashboards, flow archival, skills over MCP in FastMCP Gateway)</li><li>Kestra - 2026-12-09 - Blog: &#x27;A Governed Tool Catalog for AI Agents: From OpenAPI Spec to Approved MCP Tool&#x27;</li><li>Kestra - undated (listed above v2.1.0, whose launch blog is dated Dec 1) - v2.0.15 maintenance release: parallel plugin install (`plugins install --all`), plugins can handle OpenTelemetry traces, default Gemini model set to gemini-3.8-flash, many UI, KV, trigger and worker fixes</li><li>Flyte / Union.ai - 2026-12-10 - Blog: &#x27;What 84 RL runs say about screening ablations with LoRA&#x27; (RL training content)</li><li>Flyte / Union.ai - undated - Flyte v2.0.59 (latest): per-task system retry policy, task-level cache_max_age honored, GetStorageCredentials/GetRegistryCredentials, enforced queued-task timeouts, OCI Helm chart publishing to GHCR</li><li>Flyte / Union.ai - 2026-12-08 (borderline, ~3 days old) - Blog: &#x27;Union On-Demand Compute&#x27; early access, GPUs billed by the minute via the union-ondemand queue</li><li>Apache Airflow / Astronomer - nothing new in the window (latest dated items: Astronomer blog Dec 7; Airflow 3.4.0 blog Nov 6)</li></ul></section>
+  <ul><li>Prefect - Dec 12, 2026 - 3.9.9.dev1 nightly pre-release: deprecates `return_state` on `Task.submit`, adds cancellation support to the Dask task runner, and fixes Kubernetes worker registry credential passing and Windows `open_process` launches</li><li>Prefect - Dec 10, 2026 - 3.9.8 &#x27;Just JSON&#x27; (marked Latest): removes `orjson` from `prefect` and `prefect-client`; new writes use the standard `json` serializer, and `prefect[redis]` now requires `prefect-redis&gt;=0.5.0`</li><li>Prefect - Dec 10, 2026 - 3.9.7 &#x27;Now with improved digestion&#x27;: JSON parsing for `prefect deploy --job-variable`, masked Docket Redis URL in settings output, opt-in Rich tracebacks, cursor-style listing of deployments and flows, collapsible tracebacks in ui-v2 run logs, and a long list of bug fixes</li><li>Flyte / Union.ai - Dec 10, 2026 - Blog: &#x27;What 84 RL runs say about screening ablations with LoRA&#x27; (84 GRPO runs on Qwen3-4B and 8B using Mercor&#x27;s training config)</li><li>Airflow / Astronomer - no dated item in the last 48 hours (latest dated posts: Astronomer blog Dec 7, Apache Airflow 3.4.0 blog Nov 6)</li><li>Kestra - no dated item in the last 48 hours (latest dated post: Dec 9 blog &#x27;A Governed Tool Catalog for AI Agents&#x27;)</li></ul></section>
 
-<section class="page-sec"><h2>Method notes</h2><p>&#x27;Today&#x27; is 2026-12-11 (newest fetched_at). Items without a visible date on the page are labelled undated and are not treated as confirmed new. Pricing pages carry no change dates, so pricing flags below are judgments from page content, not confirmed changes.</p>
+<section class="page-sec"><h2>Bottom line</h2><p>No RESPOND-level event. Two WATCH items: (1) the Prefect site presents Dagster alongside Prefect and FastMCP in its navigation, which needs verification; (2) Union.ai&#x27;s published usage-based pricing (per action, vCPU, memory and GPU class, with the first $950 free) is a transparent packaging model to benchmark against.</p>
   </section>
 
 
 <footer>
-  <div>Source: supplied page rows fetched 2026-12-11. Undated GitHub releases are not confirmed as new. Pricing-page flags are judgments, not confirmed changes.</div>
+  <div>Based only on supplied page rows; newest fetched_at (2026-12-12 15:01 UTC) treated as today. Undated GitHub releases and undated pricing pages were not counted as new unless otherwise noted.</div>
   
 </footer>
 </div>
