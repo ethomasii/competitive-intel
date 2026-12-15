@@ -1,26 +1,26 @@
 {
-  "title": "Competitive Intelligence Brief: Dagster vs. Prefect, Airflow/Astronomer, Kestra, Flyte/Union.ai",
+  "title": "Competitive Intel: Prefect, Airflow/Astronomer, Kestra, Flyte/Union.ai",
   "subtitle": "Prefect, Airflow/Astronomer, Kestra, Flyte/Union.ai - refreshed every morning",
-  "summary": "Reference date is 2026-12-14, the newest fetch. Nothing dated inside the 24-48 hour window turned up for any of the four competitors. The newest dated items are Prefect's 3.9.7 release (Dec 10), Union's LoRA-screening post (Dec 10) and Union's On-Demand Compute post (Dec 8). The one signal worth watching is Flyte/Union.ai's pricing page, which reads as a recent repackaging: a published usage rate card, a $950 Team minimum and early-access On-Demand Compute. Prefect, Airflow/Astronomer and Kestra are rated IGNORE.",
+  "summary": "As of 2026-12-15 (newest fetch 15:01 UTC), three dated items landed in the last ~48 hours: two from Kestra (infra-automation positioning) and one from Union.ai (a low-signal internal engineering post). Nothing needs a response. Prefect and Airflow/Astronomer have nothing dated in the window.",
   "headline_metrics": [
     {
-      "label": "Competitors with dated news in last 48h",
-      "value": "0 of 4",
+      "label": "New dated items (24-48h)",
+      "value": "3",
       "tone": "neutral"
     },
     {
-      "label": "Rated RESPOND",
+      "label": "RESPOND",
       "value": "0",
       "tone": "neutral"
     },
     {
-      "label": "Rated WATCH",
-      "value": "1 (Flyte / Union.ai)",
-      "tone": "warning"
+      "label": "WATCH",
+      "value": "2",
+      "tone": "neutral"
     },
     {
-      "label": "Rated IGNORE",
-      "value": "3 (Prefect, Airflow/Astronomer, Kestra)",
+      "label": "IGNORE",
+      "value": "2",
       "tone": "neutral"
     }
   ],
@@ -30,31 +30,26 @@
       "title": "Prefect",
       "badge": "IGNORE",
       "tone": "neutral",
-      "summary": "No dated release, blog post or pricing change falls in the last 48 hours; the newest dated items are from Dec 7-10.",
+      "summary": "No dated release or blog post in the last 48 hours (newest dated items are Dec 9 and Dec 10) and no pricing-page change signal, so no action.",
       "sections": [
         {
           "heading": "New features",
-          "body": "Nothing dated within 48 hours. The newest dated release is 3.9.7 (stated as released December 10, 2026), four days old. Undated entries above it are 3.9.8, which removes orjson from prefect and prefect-client, and nightly builds 3.9.9.dev1 and dev2. The dev1 notes include cancellation support in the Dask task runner and a deprecation of return_state on Task.submit.",
-          "bullets": [
-            "3.9.7 - Dec 10, 2026 (outside window)",
-            "3.9.8 - undated, removes orjson dependency",
-            "3.9.9.dev1 / dev2 - undated nightlies"
-          ],
+          "body": "Nothing dated in the window. The releases page shows 3.9.9.dev1 and 3.9.9.dev2 nightlies and 3.9.8 (\"Just JSON\", removes orjson) with no dates. The dev builds are mostly dependency bumps, CI and docs, plus a deprecation of return_state on Task.submit and cancellation support for the Dask task runner. Whether they fall in the window can't be confirmed. The latest dated release, 3.9.7, is stamped Dec 10 and is outside the window.",
           "tone": null
         },
         {
           "heading": "Pricing",
-          "body": "Pricing page shows Hobby (free), Starter ($100/mo), Team ($100/user/mo) and Enterprise (custom). Nothing on the page marks a recent change, and it links to FastMCP Gateway pricing separately.",
+          "body": "No change signal on the pricing page. It lists Hobby (free), Starter ($100/mo), Team ($100/user/mo) and Enterprise (custom), with no new or recently-changed markers.",
           "tone": null
         },
         {
           "heading": "Positioning",
-          "body": "Blog posts are dated Dec 9 (Q4 roadmap recap: admin dashboards, flow archival, skills over MCP), Dec 8, Dec 7 and Dec 2, all outside the window. Themes are MCP, FastMCP and agentic workflows. The site navigation lists Dagster's product pages (data orchestration, catalog, quality, ETL/ELT) alongside Prefect and FastMCP, and a Dagster docs link. That is worth a human check, but nothing on the page shows when it appeared.",
+          "body": "The newest blog post (Dec 9, outside the window) is the Q4 roadmap recap, which covers admin dashboards, flow archival and skills over MCP in FastMCP Gateway. Nothing new in the window. The blog page's navigation lists Dagster products (data orchestration, catalog, quality, ETL/ELT) and Dagster docs/Slack/GitHub links alongside Prefect and FastMCP. The page is undated, so it can't be told whether this is new.",
           "tone": null
         },
         {
           "heading": "Should we respond?",
-          "body": "No. There is no dated, in-window change. Keep monitoring the MCP/agentic narrative and the Dagster references in Prefect's navigation.",
+          "body": "No. There are no dated items in the window.",
           "tone": null
         }
       ],
@@ -78,31 +73,26 @@
       "title": "Apache Airflow / Astronomer",
       "badge": "IGNORE",
       "tone": "neutral",
-      "summary": "No dated release, blog post or pricing change falls in the last 48 hours; the newest dated Astronomer post is Dec 7.",
+      "summary": "Nothing dated within the last 48 hours: the newest Astronomer post is Dec 7 and the Airflow blog's newest is Nov 6, and the Airflow 3.4.1 release is undated.",
       "sections": [
         {
           "heading": "New features",
-          "body": "Nothing dated within 48 hours. The top of the Airflow releases page is Airflow 3.4.1 (permission-model and API changes, many bug fixes), followed by stable 1.0.0 releases of the TypeScript, Java and Go SDKs. None of these carry a date in the fetched text, so their recency is unconfirmed. The Apache blog dates 3.4.0 (Task Loops, non-Python Dag authoring) to Nov 6, and the page order puts the 3.4.1 and SDK releases after that.",
-          "bullets": [
-            "Airflow 3.4.1 - undated",
-            "Airflow TypeScript, Java and Go SDK 1.0.0 - undated, stable releases",
-            "Airflow 3.4.0 - Nov 6, 2026 (blog)"
-          ],
+          "body": "The GitHub releases page lists Airflow 3.4.1 (a patch release with security and permission changes), the TypeScript, Java and Go SDK 1.0.0 releases, 3.4.0 (Task Loops, non-Python Dag importer) and 3.3.x. None of these carry dates on the page, so none can be confirmed as new in the last 48 hours. The Airflow 3.4.0 blog post is dated Nov 6.",
           "tone": null
         },
         {
           "heading": "Pricing",
-          "body": "Astro pricing is usage-based: Developer from $0.35/hr deployments, Team from $0.42/hr, then Business, Enterprise, Enterprise Business Critical and Astro Private Cloud. Dedicated clusters start at $2.40/hr, workers at $0.13/hr, and the Otto Intelligence Fee at $1.25/M tokens. Nothing on the page marks a recent change.",
+          "body": "No change signal on the Astro pricing page. It shows usage-based plans (Developer from $0.35/hr, Team from $0.42/hr, Business, Enterprise, Enterprise Business Critical, Private Cloud) and mentions Otto and Observe pricing, with no marker of a recent change.",
           "tone": null
         },
         {
           "heading": "Positioning",
-          "body": "The newest Astronomer blog post is Dec 7, 'The plumbing is the point', on agentic orchestration for enterprise intelligence. The next ones are Nov 17 (Otto custom MCP support) and Nov 9 (Airflow 3.4). The site promotes Otto, an AI data-engineering agent, and a Jan 14, 2027 certification webinar.",
+          "body": "The latest Astronomer post is \"The plumbing is the point\" (Dec 7, agentic orchestration for enterprise intelligence), outside the window. Nothing newer.",
           "tone": null
         },
         {
           "heading": "Should we respond?",
-          "body": "No action needed now. The undated GA of non-Python SDKs and the agentic framing are worth a check of release dates.",
+          "body": "No. There is nothing dated in the window.",
           "tone": null
         }
       ],
@@ -128,32 +118,28 @@
     {
       "key": "kestra",
       "title": "Kestra",
-      "badge": "IGNORE",
-      "tone": "neutral",
-      "summary": "No dated release, blog post or pricing change falls in the last 48 hours; the newest dated blog post is Dec 9.",
+      "badge": "WATCH",
+      "tone": "warning",
+      "summary": "Two dated items (Dec 14 and Dec 15) push Kestra into infrastructure automation as an AWX/AAP alternative, adjacent to our data-orchestration core, so monitor rather than respond.",
       "sections": [
         {
           "heading": "New features",
-          "body": "Nothing dated within 48 hours. v2.1.0 is marked Latest and is covered by the Dec 1 blog post. Its features include AI Copilot and platform MCP server tools, assets and lineage, approvals and execution search. The page lists v1.3.51 and v2.0.15 above v2.1.0, which suggests they were published after it, but neither has a date. They are patch releases with bug fixes, security-dependency bumps, parallel plugin install and OpenTelemetry trace handling.",
-          "bullets": [
-            "v2.1.0 - Dec 1, 2026 (blog)",
-            "v2.0.15 and v1.3.51 - undated patch releases"
-          ],
+          "body": "No dated release in the window. v2.1.0 is marked Latest on GitHub with no date. Its blog post (Dec 1, outside the window) is where Kestra describes it. The newest GitHub entries (v1.3.51 and v2.0.15, backports) are also undated.",
           "tone": null
         },
         {
           "heading": "Pricing",
-          "body": "Three editions: Core (open source, Apache 2.0), Cloud (usage-based, request access) and Enterprise (instance-based). Notes on the page: Cloud lists workers on your own infrastructure as 'Coming soon', and AI Copilot on your own LLM as via sales. Nothing marks these as changed recently.",
+          "body": "No clear change signal. The page shows three editions: Core (open source), Cloud (usage-based, \"Request access\") and Enterprise (instance-based). It also shows support tiers. It lists Workers on your own infrastructure as \"Coming soon\" on Cloud. There is no earlier snapshot to compare, so it can't be said to be a recent change.",
           "tone": null
         },
         {
           "heading": "Positioning",
-          "body": "Blog posts run Dec 9 (governed MCP tool catalog for AI agents), Dec 7 (AWS re:Invent, agent teams rebuilding the workflow engine), Dec 6, Dec 2 and Dec 1. Themes are governed AI agents, MCP and infrastructure automation. An earlier post is titled 'Kestra 2.0: an Airflow and Dagster Alternative Worth a Second Look'.",
+          "body": "The Dec 15 blog post \"Ansible AWX Hasn't Shipped Since July 2024: What Are Your Options?\" and the Dec 14 webinar \"Beyond glue scripts: Orchestrating TF, K8s & self-service infra\" continue Kestra's infrastructure-automation push. The site's navigation also promotes vRA and AWX/AAP migration pages.",
           "tone": null
         },
         {
           "heading": "Should we respond?",
-          "body": "No. There is no in-window change. Keep an eye on the agent-governance and assets messaging, which overlaps with Dagster's asset and lineage story.",
+          "body": "WATCH. These items target infra and ops teams, not our core data-asset buyers, so there's no direct response now. Keep tracking whether Kestra's AWX/vRA migration messaging spreads into data-platform pitches.",
           "tone": null
         }
       ],
@@ -177,32 +163,26 @@
       "title": "Flyte / Union.ai",
       "badge": "WATCH",
       "tone": "warning",
-      "summary": "No dated item falls in the last 48 hours, but the Union pricing page reads as a recent repackaging into published usage ladders with early-access On-Demand Compute, which is worth tracking.",
+      "summary": "A Dec 14 Union.ai blog post is low-signal, but the pricing page carries a new usage-rate card and \"New\"/\"Early access\" markers, so keep an eye on it.",
       "sections": [
         {
           "heading": "New features",
-          "body": "Nothing dated within 48 hours. Flyte v2.0.59 is marked Latest but carries no date. It adds a per-task system retry policy, Loki log fallback and a fix for honoring a run's overwrite_cache, plus many dependency bumps. Recent dated Union blog posts, all outside the window: Dec 10 (LoRA screening for RL runs), Dec 8 (On-Demand Compute early access), Dec 4, Dec 3, Dec 2 (Slurm connector) and Dec 1 (Union-Managed self-serve).",
-          "bullets": [
-            "Flyte v2.0.59 - undated",
-            "Union On-Demand Compute (early access) - Dec 8, 2026 blog",
-            "Union-Managed self-serve - Dec 1, 2026 blog",
-            "Slurm connector - Dec 2, 2026 blog"
-          ],
+          "body": "No dated release in the window. Flyte v2.0.59 is at the top of the releases page with no date and is mostly dependency bumps plus executor and runs fixes. Dated Union blog posts: Dec 14 (Docsy, an internal docs-agent write-up; not a product release) and Dec 10 (RL/LoRA ablation analysis, outside the window). Dec 8 (On-Demand Compute, early access) and Dec 1 (Union-Managed self-serve) are also outside the window.",
           "tone": null
         },
         {
           "heading": "Pricing",
-          "body": "The pricing page reads as a recent packaging change, though the page does not date it. Team is a $950/mo minimum credited back as usage, with the first month waived and no card at signup. Enterprise is custom on an annual commit. A published rate card has four meters: actions ($0.0030 falling to $0.0003 per action at 10M+), vCPU-hour, GB-hour and GPU-hour in three classes. Union-managed clusters are optional at $500 per cluster per month, capped at $2,500. Union On-Demand Compute and Sandboxes are marked early access, and Cost insights is tagged New.",
+          "body": "The Union.ai pricing page shows Team at a $950/mo minimum credited to usage (first month waived and first $950 free, no card at signup) and custom Enterprise on an annual commit. It also publishes ladder rates for actions, vCPU, memory and GPU classes, and optional Union-run clusters at $500 per cluster per month capped at $2,500. \"Cost insights\" is flagged New, and On-Demand Compute and Sandboxes are flagged Early access. This reads as a recent packaging move, but with no prior snapshot we can't confirm what changed.",
           "tone": null
         },
         {
           "heading": "Positioning",
-          "body": "Union markets itself as a 'durable AI runtime' for training, serving and agents. The pricing page frames a path from open-source Flyte to Team to Enterprise, built on Zero Trust (customer data stays in the customer's cloud). Blog content is heavily about RL training, agents and GPU workloads rather than classic data orchestration.",
+          "body": "Union positions Team as the step up from open-source Flyte, bring-your-own-cloud with Zero Trust security, and its Dec 14 post is about docs-agent engineering. Nothing in the window changes that framing.",
           "tone": null
         },
         {
           "heading": "Should we respond?",
-          "body": "No response yet; watch. Published, usage-based ladders and per-minute On-Demand GPU compute could pressure comparisons with Dagster pricing in AI/ML-heavy deals. Re-check next cycle for a dated announcement of the pricing model.",
+          "body": "WATCH. No dated product release or message targeting our buyers, but the published usage-based rate card is worth benchmarking against our pricing. Re-check the pricing page next cycle for diffs.",
           "tone": null
         }
       ],
@@ -225,20 +205,18 @@
   "sections": [
     {
       "heading": "What's new",
-      "body": "Only items dated inside the roughly 24-48 hour window, or pricing-page changes that read as recent, are listed. Releases without a date on the page are excluded because they cannot be confirmed as new.",
       "bullets": [
-        "Flyte / Union.ai - pricing page as of 2026-12-14 (undated) - Pricing page shows a published four-meter usage rate card (actions, vCPU, memory, GPU classes). Team is a $950/mo minimum credited to usage, with the first month waived. Union On-Demand Compute and Sandboxes are listed as early access, and Cost insights is tagged New.",
-        "Prefect - no dated items in window - Newest dated blog post is Dec 9; newest dated release (3.9.7) is Dec 10.",
-        "Apache Airflow / Astronomer - no dated items in window - Newest dated Astronomer blog post is Dec 7; Apache blog's newest is Nov 6.",
-        "Kestra - no dated items in window - Newest dated blog post is Dec 9; 2.1 blog post is Dec 1."
+        "Kestra - 2026-12-15 - Blog: \"Ansible AWX Hasn't Shipped Since July 2024: What Are Your Options?\" (Solutions; pitches Kestra as an AWX/AAP migration path)",
+        "Kestra - 2026-12-14 - Webinar video: \"Beyond glue scripts: Orchestrating TF, K8s & self-service infra\" (Diego Arias & Faizan Qazi)",
+        "Flyte / Union.ai - 2026-12-14 - Blog: \"Pointing an agent at the repo is the easy part\" (Peeter Piegaze, Agentic AI/Engineering; about their internal docs agent, Docsy)"
       ]
     },
     {
-      "heading": "Method note",
-      "body": "Many GitHub release entries (Prefect 3.9.8 and nightlies, Airflow 3.4.1 and the TypeScript/Java/Go SDK 1.0.0 releases, Kestra v1.3.51 and v2.0.15, Flyte v2.0.59) carry no date in the fetched text. They are mentioned in the per-competitor sections but not counted as confirmed new."
+      "heading": "Nothing new in window",
+      "body": "Prefect: newest dated blog post is Dec 9 and the newest dated release note is Dec 10 (3.9.7), both outside the window. The 3.9.8 and 3.9.9.dev nightlies carry no dates. Airflow/Astronomer: the newest dated blog posts are Astronomer Dec 7 and Airflow project Nov 6. Airflow 3.4.1 and the SDK 1.0.0 releases carry no dates on the page, so they can't be placed in the window."
     }
   ],
   "tables": [],
-  "footer": "Prepared from fetched pages only; newest fetch 2026-12-14 15:01 UTC treated as today. Undated release entries are excluded from the feed because they cannot be confirmed as new.",
-  "generated_at": "Dec 14, 2026 7:03 AM PST"
+  "footer": "Based only on the supplied page snapshots (newest fetch 2026-12-15 15:01 UTC). GitHub release entries without dates were not counted as new, and no pricing-page diffs were available because there are no prior snapshots.",
+  "generated_at": "Dec 15, 2026 7:03 AM PST"
 }
