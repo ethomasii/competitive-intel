@@ -1,0 +1,274 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competitive Intelligence Brief: Orchestration Competitors</title>
+<script>try{var s=localStorage.getItem("dashboard-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
+<style>
+:root{--accent:#7c5cff;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
+--bg:#0b0d12;--panel:#12151c;--panel2:#181c25;--border:#252a36;
+--text:#e7e9ee;--muted:#8b93a7;--positive:#22c55e;--negative:#ef4444;
+--warning:#f59e0b;--neutral:#94a3b8;--chart-bg:#ffffff;}
+html[data-theme="dark"]{--bg:#0b0d12;--panel:#12151c;--panel2:#181c25;--border:#252a36;
+--text:#e7e9ee;--muted:#8b93a7;--positive:#22c55e;--negative:#ef4444;
+--warning:#f59e0b;--neutral:#94a3b8;--chart-bg:#ffffff;}
+html[data-theme="light"]{--bg:#f6f7fb;--panel:#ffffff;--panel2:#f1f3f8;--border:#e2e6ef;
+--text:#141824;--muted:#5b6478;--positive:#15803d;--negative:#dc2626;
+--warning:#b45309;--neutral:#64748b;--chart-bg:#ffffff;}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.55 var(--font)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1200px;margin:0 auto;padding:28px 20px 40px}
+.preview-banner{background:var(--warning);color:#111;text-align:center;font-size:12px;font-weight:600;padding:6px 10px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;border-bottom:1px solid var(--border);padding-bottom:16px;margin-bottom:20px}
+h1{margin:0;font-size:24px;letter-spacing:-.01em}.sub{color:var(--muted);margin-top:2px}
+.stamp{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:6px}
+.summary{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:14px 16px;margin-bottom:16px;font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:20px}
+.kpi{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:10px 12px}
+.kpi .l{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em}.kpi .v{font-size:20px;font-weight:650}
+.kpi .d{font-size:12px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(380px,1fr))}
+.theme-btn{margin-left:10px;background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:3px 10px;font:inherit;font-size:12px;cursor:pointer}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.card-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.card-h h2{margin:0;font-size:19px}.card-h .s{color:var(--muted);font-size:12px}
+.badge{padding:4px 10px;border-radius:999px;font-weight:700;font-size:12px;letter-spacing:.04em;white-space:nowrap;border:1px solid currentColor}
+.tone-positive{color:var(--positive)}.tone-negative{color:var(--negative)}.tone-warning{color:var(--warning)}.tone-neutral{color:var(--neutral)}
+.take{font-weight:550}
+.metrics{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:6px}
+.m{background:var(--panel2);border-radius:8px;padding:6px 8px}.m .l{color:var(--muted);font-size:10.5px;text-transform:uppercase;letter-spacing:.05em}
+.m .v{font-weight:600;font-variant-numeric:tabular-nums}
+.chart{width:100%;border-radius:8px;border:1px solid var(--border);background:var(--chart-bg)}
+.chart-box{position:relative;height:240px;background:var(--panel2);border-radius:8px;padding:8px}
+.sec{border-top:1px solid var(--border);padding-top:10px}.sec h3{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.sec p{margin:0}.sec ul{margin:4px 0 0 18px;padding:0}.sec li{margin:2px 0}
+.src{font-size:12px;color:var(--muted)}.src a{display:inline-block;margin-right:10px}
+.page-sec{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-top:16px}
+.page-sec h2{margin:0 0 6px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}
+th,td{padding:6px 8px;border-bottom:1px solid var(--border);text-align:left}th{color:var(--muted);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+.tablewrap{overflow-x:auto}
+footer{margin-top:24px;color:var(--muted);font-size:12px;border-top:1px solid var(--border);padding-top:12px}
+footer .hist a{margin-right:10px}
+
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header>
+  <div><h1>Competitive Intelligence Brief: Orchestration Competitors</h1><div class="sub">Prefect, Airflow/Astronomer, Kestra, Flyte/Union.ai - refreshed every morning</div></div>
+  <div class="stamp"><span class="dot"></span>Updated Dec 16, 2026 7:03 AM PST<button class="theme-btn" type="button" id="theme-btn" aria-label="Switch light or dark mode">&#9680; Theme</button></div>
+</header>
+<div class="summary">Window: roughly 14–16 Dec 2026 (newest fetch 2026-12-16 15:02 UTC). Prefect and Airflow/Astronomer show nothing dated inside the window. Kestra has one new dated blog post. Flyte/Union is the only competitor with several new items, including a startup offer, benchmarks and sandbox VMs.</div>
+<div class="kpis">
+  <div class="kpi"><div class="l">New dated items in window</div><div class="v">5</div><div class="d tone-neutral">4 from Union.ai, 1 from Kestra</div></div>
+
+  <div class="kpi"><div class="l">Competitors rated IGNORE</div><div class="v">2</div><div class="d tone-neutral">Prefect, Airflow/Astronomer</div></div>
+
+  <div class="kpi"><div class="l">Competitors rated WATCH</div><div class="v">2</div><div class="d tone-warning">Kestra, Flyte/Union</div></div>
+
+  <div class="kpi"><div class="l">Competitors rated RESPOND</div><div class="v">0</div></div>
+</div>
+<div class="grid">
+
+  <section class="card">
+    <div class="card-h">
+      <div><h2>Prefect</h2></div>
+      <span class="badge tone-neutral">IGNORE</span>
+    </div>
+    <div class="take">No dated releases, blog posts or pricing changes in the last 48 hours; the newest dated blog post is Dec 9 and the pricing page shows no recent-change signal.</div>
+    <div class="card-body"><div class="card-main">
+    
+    
+    </div><div class="card-side">
+    
+    <div class="sec"><h3>New features</h3>
+      <p>Nothing dated in the window. The releases page lists nightly builds 3.9.9.dev1 and dev2 and the 3.9.8 release without publish dates; the 3.9.7 notes say &quot;Released on December 10, 2026&quot;, which is outside the window. Content is mostly dependency bumps, CI changes and bug fixes.</p>
+      
+    </div>
+    
+    <div class="sec"><h3>Pricing</h3>
+      <p>No recent pricing or packaging change is evident. The page lists Hobby (free), Starter ($100/mo), Team ($100/user/mo) and Enterprise (custom), with nothing flagged as new.</p>
+      
+    </div>
+    
+    <div class="sec"><h3>Positioning</h3>
+      <p>Latest dated blog post is Dec 9 (Q4 roadmap recap), outside the window. The site navigation presents Prefect, FastMCP and Dagster as brand sections, but nothing dated shows this changed recently.</p>
+      
+    </div>
+    
+    <div class="sec"><h3>Should we respond?</h3>
+      <p>No. Nothing new to respond to; keep routine monitoring.</p>
+      
+    </div>
+    
+    <div class="sec src"><h3>Sources</h3><a href="https://github.com/PrefectHQ/prefect/releases" target="_blank" rel="noopener">Releases · PrefectHQ/prefect</a><a href="https://www.prefect.io/blog" target="_blank" rel="noopener">Prefect Blog</a><a href="https://www.prefect.io/pricing" target="_blank" rel="noopener">Pricing - Prefect Cloud</a></div>
+    </div></div>
+  </section>
+
+  <section class="card">
+    <div class="card-h">
+      <div><h2>Apache Airflow / Astronomer</h2></div>
+      <span class="badge tone-neutral">IGNORE</span>
+    </div>
+    <div class="take">Nothing is dated inside the 48-hour window: the newest Astronomer post is Dec 7 and the newest Airflow blog post is Nov 6.</div>
+    <div class="card-body"><div class="card-main">
+    
+    
+    </div><div class="card-side">
+    
+    <div class="sec"><h3>New features</h3>
+      <p>No dated release in the window. The top of the Airflow releases feed shows Airflow 3.4.1 and 1.0.0 stable TypeScript, Java and Go SDKs, but none carries a publish date on the fetched page, so they cannot be confirmed as new. If they are fresh, they would be worth a quick check.</p>
+      
+    </div>
+    
+    <div class="sec"><h3>Pricing</h3>
+      <p>No recent change evident. Astro pricing is usage-based, with Developer deployments from $0.35/hr, Team from $0.42/hr, Business and Enterprise tiers by quote, and Private Cloud. Nothing on the page is flagged as new.</p>
+      
+    </div>
+    
+    <div class="sec"><h3>Positioning</h3>
+      <p>Latest Astronomer post is &quot;The plumbing is the point&quot; (Dec 7, agentic orchestration), outside the window. The Astronomer blog also shows the Otto data engineering agent as a positioning theme, but it is dated before the window.</p>
+      
+    </div>
+    
+    <div class="sec"><h3>Should we respond?</h3>
+      <p>No. Nothing dated is new; ignore this cycle.</p>
+      
+    </div>
+    
+    <div class="sec src"><h3>Sources</h3><a href="https://github.com/apache/airflow/releases" target="_blank" rel="noopener">Releases · apache/airflow</a><a href="https://airflow.apache.org/blog/" target="_blank" rel="noopener">Apache Airflow Blog</a><a href="https://www.astronomer.io/blog/" target="_blank" rel="noopener">The Astronomer Blog</a><a href="https://www.astronomer.io/pricing/" target="_blank" rel="noopener">Astronomer (Astro) Pricing</a></div>
+    </div></div>
+  </section>
+
+  <section class="card">
+    <div class="card-h">
+      <div><h2>Kestra</h2></div>
+      <span class="badge tone-neutral">WATCH</span>
+    </div>
+    <div class="take">One new dated post (Dec 15) targets Ansible AWX users, which extends Kestra&#x27;s infrastructure-automation push but is low direct threat to Dagster&#x27;s data-orchestration core.</div>
+    <div class="card-body"><div class="card-main">
+    
+    
+    </div><div class="card-side">
+    
+    <div class="sec"><h3>New features</h3>
+      <p>No dated release in the window. Releases v2.1.1, v2.0.16 and v1.3.52 are shown without publish dates, so they are excluded. The Dec 15 video (&quot;Build an IT Inventory That Updates Itself&quot;) and Dec 14 webinar (orchestrating Terraform, Kubernetes and self-service infra) are infra-focused content, not feature launches.</p>
+      
+    </div>
+    
+    <div class="sec"><h3>Pricing</h3>
+      <p>No recent change evident. The page shows Core (open source), Cloud (usage-based, request access) and Enterprise (instance-based). Workers on your own infrastructure are listed as &quot;Coming soon&quot; on Cloud, with no date to confirm it is recent.</p>
+      
+    </div>
+    
+    <div class="sec"><h3>Positioning</h3>
+      <p>New Dec 15 blog post, &quot;Ansible AWX Hasn&#x27;t Shipped Since July 2024: What Are Your Options?&quot;, plus the nav links for leaving VMware vRA and AWX/AAP, show Kestra marketing itself as an infrastructure and AI-agent automation platform, not just a data orchestrator.</p>
+      
+    </div>
+    
+    <div class="sec"><h3>Should we respond?</h3>
+      <p>Watch only. The AWX migration angle targets infra and platform teams rather than data teams. Revisit if Kestra&#x27;s infra and agent messaging starts appearing in data-platform deals.</p>
+      
+    </div>
+    
+    <div class="sec src"><h3>Sources</h3><a href="https://kestra.io/blog" target="_blank" rel="noopener">Kestra Blog</a><a href="https://github.com/kestra-io/kestra/releases" target="_blank" rel="noopener">Releases · kestra-io/kestra</a><a href="https://kestra.io/pricing" target="_blank" rel="noopener">Kestra Pricing</a></div>
+    </div></div>
+  </section>
+
+  <section class="card">
+    <div class="card-h">
+      <div><h2>Flyte / Union.ai</h2></div>
+      <span class="badge tone-warning">WATCH</span>
+    </div>
+    <div class="take">Union.ai shipped four dated blog posts on Dec 14–15, including a free 3-month startup offer and vendor benchmarks against Temporal and Modal, which sharpens its AI-runtime positioning and pricing for early-stage teams.</div>
+    <div class="card-body"><div class="card-main">
+    
+    
+    </div><div class="card-side">
+    
+    <div class="sec"><h3>New features</h3>
+      
+      <ul><li>Dec 14: Sandbox VMs give each piece of agent-written code its own Firecracker microVM in the customer&#x27;s own cloud; the pricing page lists Union Sandboxes as early access on Enterprise.</li><li>Dec 15: benchmarks claim a parent with 100 children finished in 0.35 s on Union versus 3.56 s on Temporal Cloud, and a sandbox ran its first command in 0.21 s versus 0.35 and 0.54 s on Modal. These are vendor-reported numbers.</li><li>Flyte v2.0.59 tops the GitHub feed but has no publish date on the page, so it is not counted as new.</li></ul>
+    </div>
+    
+    <div class="sec"><h3>Pricing</h3>
+      <p>Dec 15: &quot;Union for Startups&quot; offers three months free on Union-Managed in the startup&#x27;s own cloud account, weekly office hours with Union engineers and a 90-minute session on a first production workload; the startup&#x27;s AWS, Google Cloud or Azure credits keep paying for compute. The pricing page also shows Team at a $950/mo minimum credited to usage (waived in the first month), a published usage rate card (actions, vCPU, memory, GPU classes) and Enterprise on an annual commit. The pricing page itself is undated; the startup offer is the dated change.</p>
+      
+    </div>
+    
+    <div class="sec"><h3>Positioning</h3>
+      <p>Messaging centres on a &quot;durable AI runtime&quot; for training, serving and agents, running in the customer&#x27;s cloud. The Dec 15 benchmarks name Temporal Cloud and Modal as comparison points, not data orchestrators.</p>
+      
+    </div>
+    
+    <div class="sec"><h3>Should we respond?</h3>
+      <p>Watch. Union is positioning against Temporal and Modal for AI workloads, so direct overlap with Dagster is partial. The free startup offer and published, usage-based pricing could matter in early-stage AI-team evaluations; consider preparing a comparison or startup-offer answer if these deals show up.</p>
+      
+    </div>
+    
+    <div class="sec src"><h3>Sources</h3><a href="https://www.union.ai/blog" target="_blank" rel="noopener">The Union.ai Blog</a><a href="https://www.union.ai/pricing" target="_blank" rel="noopener">Union.ai Pricing</a><a href="https://github.com/flyteorg/flyte/releases" target="_blank" rel="noopener">Releases · flyteorg/flyte</a></div>
+    </div></div>
+  </section>
+
+</div>
+
+<section class="page-sec"><h2>What&#39;s new</h2>
+  <ul><li>Flyte / Union.ai - Dec 15, 2026 - Blog: &quot;Union for Startups: your cloud, your models, free for three months&quot; (3 months free on Union-Managed, weekly office hours, 90-minute session on a first production workload)</li><li>Flyte / Union.ai - Dec 15, 2026 - Blog: &quot;10x faster than Temporal Cloud. Sandboxes faster than Modal. Running in your cloud.&quot; (vendor benchmarks)</li><li>Flyte / Union.ai - Dec 14, 2026 - Blog: &quot;Sandbox VMs: run every agent&#x27;s code in its own VM, inside your own cloud&quot; (Firecracker microVMs in the customer&#x27;s data plane)</li><li>Flyte / Union.ai - Dec 14, 2026 - Blog: &quot;Pointing an agent at the repo is the easy part&quot; (internal docs-agent engineering post, no product change)</li><li>Kestra - Dec 15, 2026 - Blog: &quot;Ansible AWX Hasn&#x27;t Shipped Since July 2024: What Are Your Options?&quot; (migration-oriented positioning for AWX/Ansible users)</li><li>Prefect - nothing new in the window (latest dated blog post Dec 9, 2026; latest dated release notes Dec 10, 2026)</li><li>Apache Airflow / Astronomer - nothing dated in the window (latest Astronomer post Dec 7, 2026; latest Airflow blog post Nov 6, 2026)</li></ul></section>
+
+<section class="page-sec"><h2>Method note</h2><p>Only dated blog posts and dated release or pricing signals were counted. GitHub release entries for Prefect nightlies, Airflow 3.4.1 and SDK 1.0.0s, Kestra v2.1.1 and Flyte v2.0.59 show no publish date on the fetched pages, so they are not reported as new.</p>
+  </section>
+
+
+<footer>
+  <div>Generated from supplied page rows only; &quot;today&quot; = newest fetched_at (2026-12-16 15:02 UTC). Items without a visible date on the fetched page were excluded from the &quot;new&quot; count. Benchmark figures are vendor-reported and unverified.</div>
+  
+</footer>
+</div>
+
+
+<script>
+(function () {
+  var charts = [];
+  function paint() {
+  if (!window.Chart) return;
+  charts.forEach(function (ch) { ch.destroy(); });
+  charts = [];
+  var css = getComputedStyle(document.documentElement);
+  var v = function (n) { return css.getPropertyValue(n).trim(); };
+  var palette = [v("--accent"), "#38bdf8", "#f59e0b", "#22c55e", "#f472b6", "#a3e635"];
+  Chart.defaults.color = v("--muted");
+  Chart.defaults.font.family = v("--font");
+  document.querySelectorAll("canvas[data-series-id]").forEach(function (canvas) {
+    var s = JSON.parse(document.getElementById(canvas.getAttribute("data-series-id")).textContent);
+    charts.push(new Chart(canvas, {
+      type: s.type || "line",
+      data: {labels: s.labels, datasets: s.datasets.map(function (d, i) {
+        var col = d.color || palette[i % palette.length];
+        return {label: d.label, data: d.data, borderColor: col, backgroundColor: col + "33", borderWidth: i === 0 ? 2 : 1.3,
+                pointRadius: 0, tension: 0.2, fill: i === 0 && (s.type || "line") === "line" ? "origin" : false, spanGaps: true};
+      })},
+      options: {responsive: true, maintainAspectRatio: false, interaction: {mode: "index", intersect: false},
+                plugins: {legend: {labels: {boxWidth: 10}}},
+                scales: {x: {ticks: {maxTicksLimit: 6}, grid: {color: v("--border")}}, y: {grid: {color: v("--border")}}}}
+    }));
+  });
+  }
+  paint();
+  var btn = document.getElementById("theme-btn");
+  if (btn) btn.addEventListener("click", function () {
+    var root = document.documentElement;
+    var cur = root.getAttribute("data-theme") ||
+      (false && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+    var next = cur === "light" ? "dark" : "light";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("dashboard-theme", next); } catch (e) {}
+    paint();
+  });
+})();
+</script>
+
+</body>
+</html>
